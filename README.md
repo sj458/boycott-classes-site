@@ -1,1 +1,1 @@
-# boycott-classes-site
+# class
